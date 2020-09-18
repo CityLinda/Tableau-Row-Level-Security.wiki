@@ -7,4 +7,4 @@
 
 ###### 1.	In the AdventureWorks2019 database, table sales.SalesTerritory Year-to-Date Sales data is aggregated at territory (TerritoryID, Name), countries, groups.  ######
 ######        Sample data in Sales.SalesTerritory is shown in Figure 1. ######  
- ![]("/ImageFiles/Figure 1.jpg)
+ ![](/ImageFiles/Figure 1.jpg)
